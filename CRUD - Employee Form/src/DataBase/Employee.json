@@ -1,0 +1,274 @@
+{
+  "employees": [
+    {
+      "id": "e1",
+      "empId": "201",
+      "name": "Aarav Mehta",
+      "position": "Software Engineer",
+      "department": "IT",
+      "salary": 65000,
+      "email": "aarav.mehta@company.com"
+    },
+    {
+      "id": "e2",
+      "empId": "202",
+      "name": "Sanya Kapoor",
+      "position": "UI/UX Designer",
+      "department": "Design",
+      "salary": 58000,
+      "email": "sanya.kapoor@company.com"
+    },
+    {
+      "id": "e3",
+      "empId": "203",
+      "name": "Kabir Sharma",
+      "position": "Data Analyst",
+      "department": "Finance",
+      "salary": 70000,
+      "email": "kabir.sharma@company.com"
+    },
+    {
+      "id": "e4",
+      "empId": "204",
+      "name": "Maya Joshi",
+      "position": "HR Manager",
+      "department": "HR",
+      "salary": 75000,
+      "email": "maya.joshi@company.com"
+    },
+    {
+      "id": "e5",
+      "empId": "205",
+      "name": "Arjun Deshmukh",
+      "position": "Cloud Engineer",
+      "department": "IT",
+      "salary": 72000,
+      "email": "arjun.deshmukh@company.com"
+    },
+    {
+      "id": "e6",
+      "empId": "206",
+      "name": "Rhea Nair",
+      "position": "Content Strategist",
+      "department": "Marketing",
+      "salary": 56000,
+      "email": "rhea.nair@company.com"
+    },
+    {
+      "id": "e7",
+      "empId": "207",
+      "name": "Dev Malhotra",
+      "position": "Business Analyst",
+      "department": "Sales",
+      "salary": 67000,
+      "email": "dev.malhotra@company.com"
+    },
+    {
+      "id": "e8",
+      "empId": "208",
+      "name": "Tara Singh",
+      "position": "Front-End Developer",
+      "department": "IT",
+      "salary": 64000,
+      "email": "tara.singh@company.com"
+    },
+    {
+      "id": "e9",
+      "empId": "209",
+      "name": "Ishaan Reddy",
+      "position": "Back-End Developer",
+      "department": "IT",
+      "salary": 68000,
+      "email": "ishaan.reddy@company.com"
+    },
+    {
+      "id": "e10",
+      "empId": "210",
+      "name": "Zara Khan",
+      "position": "Product Manager",
+      "department": "Product",
+      "salary": 82000,
+      "email": "zara.khan@company.com"
+    },
+    {
+      "id": "e11",
+      "empId": "211",
+      "name": "Rahul Iyer",
+      "position": "System Administrator",
+      "department": "IT",
+      "salary": 61000,
+      "email": "rahul.iyer@company.com"
+    },
+    {
+      "id": "e12",
+      "empId": "212",
+      "name": "Nisha Gupta",
+      "position": "Recruitment Specialist",
+      "department": "HR",
+      "salary": 54000,
+      "email": "nisha.gupta@company.com"
+    },
+    {
+      "id": "e13",
+      "empId": "213",
+      "name": "Aditya Verma",
+      "position": "Finance Manager",
+      "department": "Finance",
+      "salary": 78000,
+      "email": "aditya.verma@company.com"
+    },
+    {
+      "id": "e14",
+      "empId": "214",
+      "name": "Simran Kaur",
+      "position": "Social Media Manager",
+      "department": "Marketing",
+      "salary": 59000,
+      "email": "simran.kaur@company.com"
+    },
+    {
+      "id": "e15",
+      "empId": "215",
+      "name": "Krishna Patel",
+      "position": "Sales Executive",
+      "department": "Sales",
+      "salary": 55000,
+      "email": "krishna.patel@company.com"
+    },
+    {
+      "id": "e16",
+      "empId": "216",
+      "name": "Meera Shah",
+      "position": "QA Engineer",
+      "department": "IT",
+      "salary": 63000,
+      "email": "meera.shah@company.com"
+    },
+    {
+      "id": "e17",
+      "empId": "217",
+      "name": "Vikram Chauhan",
+      "position": "Data Scientist",
+      "department": "R&D",
+      "salary": 90000,
+      "email": "vikram.chauhan@company.com"
+    },
+    {
+      "id": "e18",
+      "empId": "218",
+      "name": "Aditi Rao",
+      "position": "HR Executive",
+      "department": "HR",
+      "salary": 50000,
+      "email": "aditi.rao@company.com"
+    },
+    {
+      "id": "e19",
+      "empId": "219",
+      "name": "Sahil Bansal",
+      "position": "Network Engineer",
+      "department": "IT",
+      "salary": 69000,
+      "email": "sahil.bansal@company.com"
+    },
+    {
+      "id": "e20",
+      "empId": "220",
+      "name": "Leena D’Souza",
+      "position": "Graphic Designer",
+      "department": "Design",
+      "salary": 57000,
+      "email": "leena.dsouza@company.com"
+    },
+    {
+      "id": "e21",
+      "empId": "221",
+      "name": "Rohan Kulkarni",
+      "position": "Operations Manager",
+      "department": "Operations",
+      "salary": 76000,
+      "email": "rohan.kulkarni@company.com"
+    },
+    {
+      "id": "e22",
+      "empId": "222",
+      "name": "Ananya Das",
+      "position": "Customer Support",
+      "department": "Support",
+      "salary": 48000,
+      "email": "ananya.das@company.com"
+    },
+    {
+      "id": "e23",
+      "empId": "223",
+      "name": "Kabir Chawla",
+      "position": "Digital Marketing Specialist",
+      "department": "Marketing",
+      "salary": 60000,
+      "email": "kabir.chawla@company.com"
+    },
+    {
+      "id": "e24",
+      "empId": "224",
+      "name": "Aisha Siddiqui",
+      "position": "Legal Advisor",
+      "department": "Legal",
+      "salary": 85000,
+      "email": "aisha.siddiqui@company.com"
+    },
+    {
+      "id": "e25",
+      "empId": "225",
+      "name": "Kunal Aggarwal",
+      "position": "IT Support Engineer",
+      "department": "Support",
+      "salary": 56000,
+      "email": "kunal.aggarwal@company.com"
+    },
+    {
+      "id": "e26",
+      "empId": "226",
+      "name": "Pooja Saxena",
+      "position": "PR Manager",
+      "department": "Marketing",
+      "salary": 74000,
+      "email": "pooja.saxena@company.com"
+    },
+    {
+      "id": "e27",
+      "empId": "227",
+      "name": "Rajat Khurana",
+      "position": "DevOps Engineer",
+      "department": "IT",
+      "salary": 71000,
+      "email": "rajat.khurana@company.com"
+    },
+    {
+      "id": "e28",
+      "empId": "228",
+      "name": "Sneha Pillai",
+      "position": "Project Manager",
+      "department": "Product",
+      "salary": 83000,
+      "email": "sneha.pillai@company.com"
+    },
+    {
+      "id": "e29",
+      "empId": "229",
+      "name": "Yashwant Rao",
+      "position": "Accountant",
+      "department": "Finance",
+      "salary": 65000,
+      "email": "yashwant.rao@company.com"
+    },
+    {
+      "id": "e30",
+      "empId": "230",
+      "name": "Dia Fernandes",
+      "position": "Research Associate",
+      "department": "R&D",
+      "salary": 72000,
+      "email": "dia.fernandes@company.com"
+    }
+  ]
+}
